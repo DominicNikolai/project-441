@@ -2,12 +2,6 @@
   .noise {
     --lines: 0.0003px;
 
-    /*
-      repeating sub pixel radial hard stop lines
-      creates thousands, so small they distort
-      use this distortion as a mask
-      the hard stops are basically on/off lines
-    */
     mask: repeating-radial-gradient(
       circle at center,
       #000,
