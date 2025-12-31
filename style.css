@@ -8,7 +8,7 @@
       var(--lines),
       #000,
       0,
-      /* transition hints make code easier to manage */ #0000,
+       #0000,
       calc(var(--lines) * 2),
       #0000 0 /* trailing 0 is part of the hard stop logic */
     );
